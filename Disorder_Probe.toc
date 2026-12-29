@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: Disorder - Probe
+## Category: Disorder
+## Notes: A home for probes: small tests of what the game does, each with its own tab.
+## Version: 0.1.1
+## SavedVariables: Disorder_ProbeDB
+
+Host.lua
+Window.lua
+
+# One line per probe
+Probes/Quests.lua
